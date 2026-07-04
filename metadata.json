@@ -1,0 +1,6 @@
+{
+  "name": "Sargylana Atamkulova PMU",
+  "description": "Премиум перманентный макияж бровей и губ в Чикаго. Русскоязычный мастер. Пудровое напыление бровей (Ombre Powder Brows), акварельные губы (Lip Blush), коррекция. Запишитесь онлайн!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

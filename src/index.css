@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  
+  --color-gold-50: #fbf7ee;
+  --color-gold-100: #f5edd6;
+  --color-gold-200: #ebd8aa;
+  --color-gold-300: #dfbe77;
+  --color-gold-400: #d4a34d;
+  --color-gold-500: #c58933;
+  --color-gold-600: #a76d26;
+  --color-gold-700: #85511e;
+  --color-gold-800: #653c19;
+  --color-gold-900: #492a14;
+}
+
+@layer base {
+  body {
+    @apply bg-[#F5ECE3] text-stone-800 font-sans antialiased;
+  }
+}
+
+/* Custom scrollbar to match the elegant beige/gold aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fbf7ee;
+}
+::-webkit-scrollbar-thumb {
+  background: #dfbe77;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c58933;
+}
+
